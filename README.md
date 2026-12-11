@@ -15,19 +15,17 @@ I design and build scalable systems.
 
 ## Some stuff I built:
 
-- **[Order System (Microservices)](https://github.com/osenpb/m_orders_system)** – Inventory and order management system built with Spring Boot. Includes secure authentication with Keycloak. Also Transactional Outbox, DLT and SAGA patterns.
+- **[Ayni Hotels](https://github.com/osenpb/f_ayni_sistema_reservas)** – Web platform connecting clients with hotels across Peru. Includes role-based access control, booking logic and layered backend architecture.
 
 - **[Osen Shop](https://github.com/osenpb/f_osenshop)** – Minimalist full stack e-commerce application built with Spring Boot and Angular. Includes product catalog, shopping cart and MercadoPago payment gateway integration.
 
-- **[Ayni Hotels](https://github.com/osenpb/f_ayni_sistema_reservas)** – Web platform connecting clients with hotels across Peru. Includes role-based access control, booking logic and layered backend architecture.
+- [Ledger] - Fintech component thought for integrating with businesses. Include supplier webhook simulation (work in progress).
 
-- **SaaS Legal Search Platform** – Filter-based legal document search engine. (work in progress)
+- **[Order System (Microservices)](https://github.com/osenpb/m_orders_system)** – Inventory and order management system built with Spring Boot. Includes secure authentication with Keycloak. Also Transactional Outbox, DLT and SAGA patterns.
 
 - **[Hyrax Studio](https://github.com/osenpb/HyraxDB) + MCP** - A rust-based database client for rapid search. (work in progress)
 
-- **[RTChat](https://github.com/osenpb/RTChat)** - Real-time chat with user-friendly UX/UI. Using STOMP protocol and SockJS.
- 
-- **[Kanban MiniApp](https://github.com/osenpb/kanban-mini-app)** - Mini app Kanban to track tasks.
+- **SaaS Legal Search Platform** – Filter-based legal document search engine. (work in progress)
 
 
 ## Currently:
