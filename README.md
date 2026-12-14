@@ -23,9 +23,12 @@ I design and build scalable systems.
 
 - **[Order System (Microservices)](https://github.com/osenpb/m_orders_system)** – Inventory and order management system built with Spring Boot. Includes secure authentication with Keycloak. Also Transactional Outbox, DLT and SAGA patterns.
 
-- **[Hyrax Studio](https://github.com/osenpb/HyraxDB) + MCP** - A rust-based database client for rapid search. (work in progress)
-
 - **SaaS Legal Search Platform** – Filter-based legal document search engine. (work in progress)
+
+- **[Hyrax Studio](https://github.com/osenpb/HyraxDB) + MCP** - A rust-based database client for rapid search. (work in progress)
+- **[Noto App](https://github.com/osenpb/noto-app) - Rust-based notepad.
+
+
 
 
 ## Currently:
