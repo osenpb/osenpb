@@ -19,7 +19,7 @@ I design and build scalable systems.
 
 - **[Osen Shop](https://github.com/osenpb/f_osenshop)** – Minimalist full stack e-commerce application built with Spring Boot and Angular. Includes product catalog, shopping cart and MercadoPago payment gateway integration.
 
-- **[Ledger](https://github.com/osenpb/ledger-app)** - Fintech component thought for integrating with businesses.
+- **[Ledger](https://github.com/osenpb/ledger-app)** - Fintech components thought for integrating with businesses.
 
 - **[Order System (Microservices)](https://github.com/osenpb/m_orders_system)** – Inventory and order management system built with Spring Boot. Includes secure authentication, Transactional Outbox, DLT and SAGA patterns.
   
