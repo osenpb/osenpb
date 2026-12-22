@@ -10,6 +10,7 @@ I design and build scalable systems.
 - System design
 - Product design
 - Database advanced (SQL)
+- Advanced Security
 - Cloud (AWS)
 ---
 
