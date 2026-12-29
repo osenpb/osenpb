@@ -28,7 +28,7 @@ I design and build scalable systems.
 
 - **[Noto App](https://github.com/osenpb/noto-app)** - Rust-based notepad.
 
-- **[Aether](https://github.com/osenpb/noto-app)** - Extended custom notebook to complex workflows or study.
+- **[Aether](https://github.com/osenpb/aether-app)** - Extended custom notebook to complex workflows or study.
 
 - **SaaS Legal Search Platform** – Filter-based legal document search engine. (work in progress)
 
